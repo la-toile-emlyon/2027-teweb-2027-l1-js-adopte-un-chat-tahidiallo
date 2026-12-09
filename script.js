@@ -59,7 +59,14 @@ function createCard(cat) {
 
   return card;
 }
-cardsContainer.appendChild(createCard(cats[0]));
+
+// ETAPE 6
+cats.forEach((cat) => {
+  cardsContainer.appendChild(createCard(cat));
+});
+
+// PARTIE C // ETAPE 7
+
 
 
 
